@@ -15,7 +15,7 @@ It adds detail to [`Doc/documentcollectionformat.md`](../Doc/documentcollectionf
 | [`notion.md`](notion.md) | Notion as a document collection: strengths, what exporting really involves on a free account, how AI tools reach the content. |
 | [`notaku.md`](notaku.md) | Notaku: turning a Notion workspace into a public website. What it adds, what it costs, what it does not change. |
 | [`githubmarkdown.md`](githubmarkdown.md) | GitHub + Markdown, and GitHub + VSCode + Markdown: the plain-files approach, and how a group can work on it together. |
-| [`collectionsforllms.md`](collectionsforllms.md) | System-independent habits that make any collection easier for AI tools to use: structure, metadata, links, AGENTS.md, llms.txt, MCP, versioning, leaving a system. |
+| [`collectionsforllms.md`](collectionsforllms.md) | System-independent habits that make any collection easier for AI tools to use: structure, metadata, links, AGENTS.md, llms.txt, OKF, MCP, versioning, leaving a system. |
 | [`adjacenttools.md`](adjacenttools.md) | Three tools next to the collection: ComfyUI (images), n8n (automation), Neo4j LLM Knowledge Graph Builder (turn documents into a graph). |
 
 **Obsidian** already has its section in [`Doc/documentcollectionformat.md`](../Doc/documentcollectionformat.md#2-obsidian) and in [`ChatWithDocs/integral.md`](../ChatWithDocs/integral.md), so it is linked here and not rewritten. A first-hand "Obsidian from the user's side" page would fit this folder well; it is best written by someone who uses it daily.
