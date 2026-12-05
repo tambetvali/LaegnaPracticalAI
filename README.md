@@ -100,6 +100,12 @@ These systems index your documents permanently and allow deep, structured conver
 
 ---
 
+## 🧑‍💻 **UserViews**  
+**Folder:** [`UserViews`](./UserViews)  
+Short overviews of document-collection systems from a user's point of view (Notion, Notaku, GitHub + Markdown), habits that make any collection easier for AI tools to use, and three adjacent tools (ComfyUI, n8n, Neo4j LLM Knowledge Graph Builder).
+
+---
+
 ## 🌐 **DocsOwnWebpages**  
 **Folder:** [`DocsOwnWebpages`](./DocsOwnWebpages)  
 Turn your Document Collection into **websites** using ICD (Instruct → Chat → Deploy) systems like:
