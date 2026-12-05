@@ -102,7 +102,7 @@ These systems index your documents permanently and allow deep, structured conver
 
 ## 🧑‍💻 **UserViews**  
 **Folder:** [`UserViews`](./UserViews)  
-Short overviews of document-collection systems as their users describe them — Notion, Notaku, GitHub + Markdown — plus habits that make any collection easier for AI tools to use, and three adjacent tools (ComfyUI, n8n, Neo4j LLM Knowledge Graph Builder).
+Short overviews of document-collection systems from a user's point of view (Notion, Notaku, GitHub + Markdown), habits that make any collection easier for AI tools to use, and three adjacent tools (ComfyUI, n8n, Neo4j LLM Knowledge Graph Builder).
 
 ---
 

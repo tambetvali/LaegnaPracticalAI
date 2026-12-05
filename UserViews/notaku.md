@@ -1,10 +1,10 @@
-# 🌐 Notaku — a Website on Top of Notion
+# 🌐 Notaku: a Website on Top of Notion
 
-*Checked against the vendor's own pages on 2026-12-05. Tags: **[Fact]**, **[Opinion]**, **[Tested]**, **[Unverified]**, see the folder [`README.md`](README.md).*
+*Checked against the vendor's own pages on 2026-12-05. Tags **[Fact]**, **[Opinion]**, **[Tested]** and **[Unverified]** are explained in the folder [`README.md`](README.md).*
 
 **Notaku** takes pages from a Notion workspace and publishes them as a website. You keep writing in Notion; Notaku is the shop window. The Laegna material is published this way at [laegna.notaku.site](https://laegna.notaku.site/). The one-line mention in [`ChatProvider/readme.md`](../ChatProvider/readme.md) ("Notion AI + Notaku") is expanded here.
 
-*This page is written from public documentation, not from daily use. Tambet runs a Notaku site, so corrections from that experience are welcome.*
+*This page is written from public documentation, not from daily use. Corrections from daily use are welcome.*
 
 ---
 
@@ -14,7 +14,7 @@
 - **[Fact]** Listed features: built-in search, hosting on a CDN, social preview images, multi-language sites (each language is a separate Notion page), visitor feedback, e-mail collection, multiple versions of a site, custom domain, and "Ask AI and Semantic Search" over your Notion content. [notaku.so](https://www.notaku.so/)
 - **[Unverified]** The AI and semantic-search feature is listed on the homepage; it has not been tested for this page.
 
-## 💶 Plans, as shown on the homepage (monthly billing, excl. VAT)
+## 💶 Plans, as shown on the homepage
 
 | Plan | Notion pages | Notes |
 |---|---|---|
@@ -23,7 +23,7 @@
 | Business | 150 | 5 seats, advanced customization, custom JavaScript and CSS |
 | Business Plus | 2,000 | Unlimited seats, versions, auto sync, host under a subdirectory |
 
-**[Fact]** Pages with content and database items with content count towards the limit; if you exceed it, only part of your pages are synced. Prices are those shown on the page on the date above and may change. [notaku.so](https://www.notaku.so/)
+**[Fact]** Pages with content and database items with content count towards the limit; if you exceed it, only some of your pages are synced. Plan details are those shown on the page on the date above and may change. [notaku.so](https://www.notaku.so/)
 
 ## 🔍 What an AI tool sees
 
@@ -33,9 +33,9 @@
 
 ## ⚠️ Limits worth knowing
 
-- **[Fact]** Notaku does not store your writing; it mirrors it. Your data stays in Notion, so everything on [`notion.md`](notion.md) about exports still applies.
-- **[Fact]** The homepage says the service is run by a single developer. **[Opinion]** Fine for a personal site; for anything you cannot lose, keep a Markdown export as a fallback.
-- **[Opinion]** Page limits matter for collections: a few hundred small pages hit the Business ceiling faster than expected.
+- **[Fact]** Notaku is not where your writing lives; it mirrors it from Notion. Your data stays in Notion, so everything in [`notion.md`](notion.md) about exports still applies.
+- **[Fact]** The homepage says the service is run by a single developer. **[Opinion]** This is fine for a personal site; for anything you cannot lose, keep a Markdown export as a fallback.
+- **[Opinion]** Page limits matter for collections: a collection of a few hundred small pages is already over the Business limit of 150.
 
 ## ❓ Questions for people who use it
 

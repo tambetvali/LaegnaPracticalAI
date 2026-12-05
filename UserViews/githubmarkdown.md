@@ -1,8 +1,8 @@
 # 🐙 GitHub + Markdown (and VSCode) as a Document Collection
 
-*Checked against official documentation on 2026-12-05. Tags: **[Fact]**, **[Opinion]**, see the folder [`README.md`](README.md).*
+*Checked against official documentation on 2026-12-05. Tags **[Fact]** and **[Opinion]** are explained in the folder [`README.md`](README.md).*
 
-The plainest option: a folder tree of `.md` files, stored in a git repository, shown by GitHub and edited in whatever you like. This repository is itself an example. The general description is in [`Doc/documentcollectionformat.md`](../Doc/documentcollectionformat.md); this page adds what a group needs when several people write together.
+The plainest option: a folder tree of `.md` files, stored in a git repository, shown by GitHub and edited in any editor you like. This repository is itself an example. The general description is in [`Doc/documentcollectionformat.md`](../Doc/documentcollectionformat.md); this page adds what a group needs when several people write together.
 
 ---
 
@@ -21,7 +21,7 @@ The plainest option: a folder tree of `.md` files, stored in a git repository, s
 A workable routine for a small group:
 
 1. One topic per file; each folder has a `README.md` as its index (this repo already does that).
-2. Anyone proposes a change as a pull request, small and about one thing.
+2. Anyone can propose a change as a small pull request about one thing.
 3. The owner of the area reviews, edits and merges. Discussion happens in the pull request, not in the file.
 4. If text was written with AI, say so near the top, as the main [`README.md`](../README.md) does, and say who checked it.
 
@@ -30,13 +30,13 @@ A workable routine for a small group:
 ## 🆚 Compared with the other systems
 
 - **Obsidian** reads the same files, so a repo can be opened as a vault. **[Opinion]** Use standard `[text](relative/path.md)` links if both GitHub and Obsidian readers matter; `[[wikilinks]]` are an Obsidian convention that other renderers may not follow.
-- **Notion** is easier for people who dislike files, but is harder to leave ([`notion.md`](notion.md)).
+- **Notion** is easier for people who dislike files, but it is harder to leave ([`notion.md`](notion.md)).
 
 ## ⚠️ Things that hurt
 
 - **[Opinion]** Git is a barrier for some contributors. The browser editor lowers it; it does not remove it.
 - **[Opinion]** Large images and videos bloat a repository. Keep heavy media elsewhere and link it, with a short Markdown description beside each link.
-- **[Opinion]** Two people editing the same paragraph produces merge conflicts. Small files and small pull requests avoid most of them.
+- **[Opinion]** When two people edit the same paragraph, the result is a merge conflict. Small files and small pull requests avoid most of them.
 
 ## 📝 Author's note
 

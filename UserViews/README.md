@@ -1,6 +1,6 @@
-# 🧑‍💻 User Views — Document Collection Systems, Described From the Inside
+# 🧑‍💻 User Views: Document Collection Systems from a User's Point of View
 
-This folder holds short, practical overviews of the systems people use to build document collections, written as a **user** of the system would describe them: what it feels like, what it does well, where it hurts, and how you get your files out again.
+This folder holds short, practical overviews of the systems people use to build document collections, written from a user's point of view: what it feels like, what it does well, where it hurts, and how you get your files out again.
 
 It adds detail to [`Doc/documentcollectionformat.md`](../Doc/documentcollectionformat.md), which compares VSCode, Obsidian and Notion at a high level. Nothing in that file is replaced.
 
@@ -24,28 +24,28 @@ It adds detail to [`Doc/documentcollectionformat.md`](../Doc/documentcollectionf
 
 ## 🧭 Quick comparison
 
-*(Short and simplified; details and sources are in the files above. The first three columns are facts as checked on 2026-12-05, the "Good for" column is opinion.)*
+*(Short and simplified; details and sources are in the files above. The first three columns are facts as checked on 2026-12-05; the "Good for" column is opinion.)*
 
 | System | Where the content lives | Getting it out | Good for |
 |---|---|---|---|
 | GitHub + Markdown | Plain `.md` files in a git repository | Already files; `git clone` is the export | Long-lived collections, many contributors, full history |
 | Obsidian | Plain `.md` files in a local folder | Already files | One person's connected notes |
 | Notion | Cloud workspace of blocks and databases | Markdown + CSV export, with caveats ([`notion.md`](notion.md)) | Quick editing, databases, mixed teams |
-| Notaku | A website generated from Notion pages; content stays in Notion | Leaving Notaku costs nothing; leaving Notion see above | Publishing a Notion workspace as a site |
+| Notaku | A website generated from Notion pages; content stays in Notion | Nothing to export from Notaku itself; for leaving Notion, see above | Publishing a Notion workspace as a site |
 
 ---
 
 ## 🏷️ Labels used in these files
 
-- **[Fact]** — stated in official documentation or tested; the source is linked.
-- **[Opinion]** — the author's judgement; others may reasonably disagree.
-- **[Tested]** — checked by the author on the date given; may change.
-- **[Unverified]** — claimed by the vendor or recalled from use; not checked here.
+- **[Fact]**: stated in official documentation or tested; the source is linked.
+- **[Opinion]**: the author's judgement; others may reasonably disagree.
+- **[Tested]**: checked by the author on the date given; may change.
+- **[Unverified]**: claimed by the vendor or recalled from use; not checked here.
 
 ---
 
 ## 🤝 Adding a system
 
-Short template: *what it is → what a user does with it → what it is good for → what hurts → how to leave → sources.* Keep it under about two screens and add one comparison row to the table above.
+Short template: *what it is → what a user does with it → what it is good for → what hurts → how to leave → sources.* Keep it to about two screens and add one row to the comparison table above.
 
 *Licensed under CC BY-NC-SA 4.0 like the rest of this repository. Contributed by Alvar Laigna.*
