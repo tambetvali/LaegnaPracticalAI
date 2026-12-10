@@ -4,6 +4,7 @@
 <p align="center"> <a href="https://www.youtube.com/watch?v=MUY02PEmahk"> <img src="https://img.youtube.com/vi/MUY02PEmahk/hqdefault.jpg" width="360"> </a>
  <br> <a href="https://www.youtube.com/watch?v=MUY02PEmahk">🛠️ Use case story 🛠️</a> </p>
 
+<a id="main-content"></a>
 
 # 🌐 Laegna Practical AI  
 ### **Your Portal to Practical, Document‑Driven Artificial Intelligence**
